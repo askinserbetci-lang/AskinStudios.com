@@ -1,6 +1,6 @@
 // The channel's newest videos and Shorts, read from YouTube's public feeds on Vercel's side
 // (browsers can't read those feeds directly). No key needed; the answer is cached for 30 minutes.
-const HANDLE = 'askinserbetci';
+const HANDLE = 'AskinStudios';
 const CHANNEL = 'UCacRHyoQvLt3W7l8MDlpZzQ';
 
 const decode = s =>
