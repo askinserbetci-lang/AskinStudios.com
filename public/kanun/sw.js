@@ -20,7 +20,9 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   const sameApp = url.origin === location.origin && url.pathname.startsWith(new URL('./', self.registration.scope).pathname);
   const fonts = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
-  if (!sameApp && !fonts) return;
+  // the AI Studio copy loads its band/keyboard sounds from the live website: keep those too, for offline gigs
+  const sounds = url.origin === 'https://www.askinstudios.com' && /^\/kanun\/(band|sounds)\//.test(url.pathname);
+  if (!sameApp && !fonts && !sounds) return;
   // the update check must always ask the website, never the offline copy
   if (url.pathname.endsWith('/version.json') || url.pathname.endsWith('/offline-files.json')) return;
   // editor preview (dev server): source files keep the same name on every change, so never keep copies of them
