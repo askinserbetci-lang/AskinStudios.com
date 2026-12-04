@@ -173,6 +173,15 @@
           "value": "*"
         }
       ]
+    },
+    {
+      "source": "/kanun/(band|sounds)/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
     }
   ]
 }
