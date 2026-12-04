@@ -1,6 +1,6 @@
 {
-  "name": "MakamStage — Askin Studios",
-  "short_name": "MakamStage",
+  "name": "Stage AiQ TEST",
+  "short_name": "AiQ TEST",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -21,7 +21,7 @@
     }
   ],
   "id": "./",
-  "description": "Live rig for makam music: oud, kanun, bağlama, violin, guitar and voice.",
+  "description": "Performance Arranger Workstation with Makam Engine. Play more. Go further.",
   "categories": [
     "music",
     "entertainment"
