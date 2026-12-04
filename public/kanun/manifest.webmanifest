@@ -1,6 +1,6 @@
 {
-  "name": "Stage AiQ TEST",
-  "short_name": "AiQ TEST",
+  "name": "Stage AiQ — Askin Studios",
+  "short_name": "Stage AiQ",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
